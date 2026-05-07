@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <div class="header-box">
+        <!-- LEFT-SIDE -->
+        <div class="logo">
+            <a href="#" class="cinebot">
+                <img src="C:\Users\Shubhani\OneDrive\Desktop\Data\logo\logo.png" alt="CineBot" class="cinebot">
+            </a>
+        </div>
+        <!-- RIGHT-SIDE -->
+            <div class="navbar">
+                <div class="home"><a href="#">Home</a></div>
+                <div class="search-container">
+                  <input type="text" id="Search" placeholder="Search movies and tv shows...">
+                </div>
+                <div class="my-list"><a href="#myListRow">My List</a></div>
+                <div class="sign-in"><a href="#">sign-in/Log-in</a></div>
+            </div>
+    </div>
+
+<!-- Home Page -->
+    <main class="main-content">
+        <!-- LEFT-SIDE -->
+    <div class="text">
+        <h1>Unlimited Movies & TV Shows</h1>
+        <p>Browse Movies And TV Shows Rendered to Your Taste.</p>
+        
+    </div>
+<!-- RIGHT-SIDE -->
+    <div class="movie-poster">
+        <div class="poster p1"><a href="https://www.youtube.com/watch?v=KisPhy7T__Q&pp=ygUbYW5uYWJlbGxlIGNyZWF0aW9uIHRyYWlsbGVy" target="_blank" class="movie-link"><img src="https://m.media-amazon.com/images/M/MV5BMjA1MzIwMjMxNF5BMl5BanBnXkFtZTgwMDQ3NTc2MjI@._V1_.jpg" alt="Annabelle">
+        <div class="poster-info">
+            <h3>Annabelle: Creation</h3>
+            <p>2017 • Horror/Mystery • 6.5/10</p>
+           
+        </div>
+        </a></div>
+        <div class="poster p2"><a href="https://www.youtube.com/watch?v=FK9BQm471c0&pp=ygUidGhlIG1hcCB0aGF0IGxlYWRzIHRvIHlvdSB0cmFpbGxlcg%3D%3D" target="_blank" class="movie-link"><img src="https://m.media-amazon.com/images/S/pv-target-images/eaf4322710454049d9fdc444a65e46172d7034dd8ab9945fff6c2b9778202a07.png" alt="Map">
+        <div class="poster-info">
+            <h3>The Map That Leads to You</h3>
+            <p>2025 • Romance/Drama • 6.2/10</p>
+        
+        </div>
+        </a></div>
+        <div class="poster p3"><a href="https://www.youtube.com/watch?v=aMcmfonGWY4&pp=ygUUYmxpbmsgdHdpY2UgdHJhaWxsZXI%3D" target="_blank" class="movie-link"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Blink_Twice_poster.jpeg/250px-Blink_Twice_poster.jpeg" alt="Blink Twice">
+        <div class="poster-info">
+            <h3>Blink Twice</h3>
+            <p>2024 • Thriller • 6.5/10</p>
+           
+        </div>
+        </a></div>
+        <div class="poster p4"><a href="https://www.youtube.com/watch?v=BKOVzHcjEIo&pp=ygUSZGh1cmFuZGhhciB0cmFpbGVy" target="_blank" class="movie-link"><img src="https://m.media-amazon.com/images/M/MV5BMmEzMzM1OGMtMDVkYS00NGMwLTgyNzAtZjgyNWU4NTlhZDc4XkEyXkFqcGc@._V1_.jpg" alt="Durandhar">
+        <div class="poster-info">
+            <h3>Dhurandhar</h3>
+            <p>2025 • Action/Crime • 8.3/10</p>
+    
+        </div>
+        </a></div>
+        <div class="poster p5"><a href="https://www.youtube.com/watch?v=vWOHwI_FgAo&pp=ygUXbGVnYWxseSBibG9uZGUgdHJhaWxsZXI%3D" target="_blank" class="movie-link"><img src="https://m.media-amazon.com/images/M/MV5BNTEyNjUwMTkxMV5BMl5BanBnXkFtZTcwNjk0NDk0NA@@._V1_FMjpg_UX1000_.jpg" alt="Legally Blonde">
+        <div class="poster-info">
+            <h3>Legally Blonde</h3>
+            <p>2001 • Comedy/Romance • 6.5/10</p>
+        
+        </div>
+        </a></div>
+        <div class="poster p6"><a href="https://www.youtube.com/watch?v=6ZOZwUQKu3E&pp=ygUedGhlIGRldmlsIHdlYXJzIHByYWRhIHRyYWlsbGVy" target="_blank" class="movie-link"><img src="https://m.media-amazon.com/images/M/MV5BOWM3NTI3YWEtYjJmMy00M2U5LWI1NzEtZWM3ZDY2ZWNjOGRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Prada">
+        <div class="poster-info">
+            <h3>The Devil Wears Prada</h3>
+            <p>2006 • Comedy/Drama • 7/10</p>
+      
+        </div>
+        </a></div>
+    </div>
+</main>
+
+<br>
+<!-- MOVIE-GENRES -->
+ <main class="genre-section">
+    <!-- TOP 10 PICKS FOR YOU -->
+    <div class="genre-row">
+        <h2>Top 10 Picks For You</h2>
+        <div class="movie-list">
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Scream 7"
+     data-year="2026"
+     data-duration="1h 54m"
+     data-img="https://cdn.district.in/movies-assets/images/cinema/Scream-7_Cover-453e0a50-b62e-11f0-8da6-1b3ba6cd43b3.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror, Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=UJrghaPJ0RY&t=16s&pp=ygUQc2NyZWFtIDcgdHJhaWxlctIHCQneCgGHKiGM7w%3D%3Dn "><div class="poster-img-container"><img src="https://cdn.district.in/movies-assets/images/cinema/Scream-7_Cover-453e0a50-b62e-11f0-8da6-1b3ba6cd43b3.jpg" alt="scream 7"> <div class="poster-info">
+            <h3>Scream 7</h3>
+            <p>2026 • Horror/Mystery • 5.7/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Frankenstein"
+     data-year="2025"
+     data-duration="2h 32m"
+     data-img="https://cdn.mos.cms.futurecdn.net/DYgiM6K3WKweaHeGBFxau5.jpg"
+     data-desc="A scientist obsessed with conquering death gives life to a creature who's neither monster nor man in Guillermo del Toro's retelling of the iconic novel."
+     data-cast="Oscar Isaac, Jacob Elordi, Mia Goth"
+     data-genres="US, Sci-Fi, Creature Features"
+     data-rating="A"
+     data-advisory="Violence, gore, nudity, tobacco use"
+     data-availability="https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/81507921?source=35"
+     data-trailer="https://www.youtube.com/watch?v=8aulMPhE12g&pp=ygUUZnJhbmtlbnN0ZWluIHRyYWlsZXI%3D"><div class="poster-img-container"><img src="https://cdn.mos.cms.futurecdn.net/DYgiM6K3WKweaHeGBFxau5.jpg" alt="Frankenstein">
+                <div class="poster-info">
+            <h3>Frankenstein</h3>
+            <p>2025 • Horror/Sci-fi • 7.4/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Gangubai Kathiawadi"
+     data-year="2022"
+     data-duration="2h 33m"
+     data-img="https://images.hindustantimes.com/img/2022/02/02/1600x900/Gangubai_1643785236716_1643785261330.jpeg"
+     data-desc="Duped and sold to a brothel, a young woman fearlessly reclaims her power, using underworld connections to preside over the world she was once a pawn in."
+     data-cast="Alia Bhatt, Vijay Raaz, Seema Pahwa"
+     data-genres="Hindi-Language Movies, Drama Movies, Movies Based on Books"
+     data-rating="U/A 16+"
+     data-advisory="Sexual violence, tobacco use"
+     data-availability="https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/81280352?source=35"
+     data-trailer="https://www.youtube.com/watch?v=N1ZwRv3vJJY&pp=ygUaZ2FuZ3ViYWkga2F0aGlhd2FkaXRyYWlsZXLSBwkJ3goBhyohjO8%3D"><div class="poster-img-container"><img src="https://images.hindustantimes.com/img/2022/02/02/1600x900/Gangubai_1643785236716_1643785261330.jpeg" alt="gangubai">
+            <div class="poster-info">
+            <h3>Gangubai Kathiawadi</h3>
+            <p>2022 • Drama • 7.8/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Red Rooms"
+     data-year="2023"
+     data-duration="1h 58m"
+     data-img="https://m.media-amazon.com/images/S/pv-target-images/ff64a134eb160ff3291e1b242360950c30470650e873e2e1b553f9820de53251._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/amcplus/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1613,885,228,117_kv9f521609c26a2a9e264491870f1f07a8_SX500_FMjpg_.jpg"
+     data-desc="The high-profile case of serial killer Ludovic Chevalier has just gone to trial, and Kelly-Anne is obsessed. When reality blurs with her morbid fantasies, she goes down a dark path to seek the final piece of the puzzle: the missing video of a murdered 13-year-old girl, to whom Kelly-Anne bears a disturbing resemblance."
+     data-cast="Juliette Gariépy, Laurie Babin, Sasha Samar"
+     data-genres="Horror, suspense, dark"
+     data-rating="A"
+     data-advisory="violence, foul language, alcohol use, Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.e2128d63-42f0-4f77-8d2c-38e1b7ae0cc9?autoplay=0&ref_=atv_cf_strg_wb"
+     data-trailer="https://www.youtube.com/watch?v=hYb9CESlrKc&pp=ygURcmVkIHJvb21zIHRyYWlsZXI%3D"><div class="poster-img-container"><img src="https://m.media-amazon.com/images/S/pv-target-images/ff64a134eb160ff3291e1b242360950c30470650e873e2e1b553f9820de53251._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/amcplus/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1613,885,228,117_kv9f521609c26a2a9e264491870f1f07a8_SX500_FMjpg_.jpg" alt="red rooms">
+            <div class="poster-info">
+            <h3>Red Rooms</h3>
+            <p>2023 • Horror/Crime • 7.1/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Shutter Island"
+     data-year="2010"
+     data-duration="2h 18m"
+     data-img="https://w0.peakpx.com/wallpaper/981/859/HD-wallpaper-movie-shutter-island.jpg"
+     data-desc="As a violent storm ravages Shutter Island, a US marshal's search for a psychiatric hospital's missing patient turns into a chilling fight for the truth."
+     data-cast="Leonardo DiCaprio, Mark Ruffalo, Ben Kingsley"
+     data-genres="US, Thriller Movies, Mystery Movies"
+     data-rating="U/A 16+"
+     data-advisory="Violence, language, gore, nudity, tobacco use"
+     data-availability="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqzIKrUiJfulr7V1yCXLx5rFm_DAzVJbiIFw&s|https://www.hotstar.com/in/movies/shutter-island/1971001342?utm_source=gwa, https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/70095139?source=35, https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.e2128d63-42f0-4f77-8d2c-38e1b7ae0cc9?autoplay=0&ref_=atv_cf_strg_wb|https://www.primevideo.com/dp/amzn1.dv.gti.96a9f66f-ebc6-babe-8f4a-9209c94c29e9?autoplay=0&ref_=atv_cf_strg_wb"
+     data-trailer="https://www.youtube.com/watch?v=v8yrZSkKxTA&pp=ygUWc2h1dHRlciBpc2xhbmQgdHJhaWxlctIHCQneCgGHKiGM7w%3D%3D"><div class="poster-img-container"><img src="https://w0.peakpx.com/wallpaper/981/859/HD-wallpaper-movie-shutter-island.jpg" alt="shutter island">
+             <div class="poster-info">
+            <h3>Shutter Island</h3>
+            <p>2010 • Horror/Mystery • 8.2/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Blink Twice"
+     data-year="2024"
+     data-duration="1h 42m"
+     data-img="https://img.englishcinemaparis.com/5VHatzq9uMDONmt3Ay9jjLK_nPkkXJSbB70JW4uZvRQ/resize:fill:800:450:1:0/gravity:sm/aHR0cHM6Ly9leHBhdGNpbmVtYXByb2QuYmxvYi5jb3JlLndpbmRvd3MubmV0L2ltYWdlcy81MWY5MDY3Ny0yYTM5LTQ1MzctYWExOC1iNzNjZTg1M2Q2ZGYuanBn.jpg"
+     data-desc="When tech billionaire Slater King meets waitress Frida at his fundraising gala, sparks fly. He invites her to join him and his friends on a dream vacation on his private island. But as strange things start to happen, Frida begins to question her reality."
+     data-cast="Naomi Ackie, Channing Tatum, Christian Slater"
+     data-genres="Horror, suspense, dark"
+     data-rating="A"
+     data-advisory="violence, sexual content, foul language, nudity, alcohol use, substance use, tobacco depictions, Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.6e6ffd36-36cd-4131-b46d-a62e8439bba7?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/gozlerini-krp/umc.cmc.707bhzcggulg7atol50f11398?action=play"
+     data-trailer="https://www.youtube.com/watch?v=aMcmfonGWY4&t=18s&pp=ygUTYmxpbmsgdHdpY2UgdHJhaWxlcg%3D%3D">  <div class="poster-img-container"><img src="https://img.englishcinemaparis.com/5VHatzq9uMDONmt3Ay9jjLK_nPkkXJSbB70JW4uZvRQ/resize:fill:800:450:1:0/gravity:sm/aHR0cHM6Ly9leHBhdGNpbmVtYXByb2QuYmxvYi5jb3JlLndpbmRvd3MubmV0L2ltYWdlcy81MWY5MDY3Ny0yYTM5LTQ1MzctYWExOC1iNzNjZTg1M2Q2ZGYuanBn.jpg" alt="blink twice">
+            <div class="poster-info">
+            <h3>Blink Twice</h3>
+            <p>2024 • Horror/Mystery • 6.5/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Peaky Blinders: The Immortal Man"
+     data-year="2026"
+     data-duration="1h 54m"
+     data-img="https://i0.wp.com/streamingmovienight.com/wp-content/uploads/2026/03/646505535_1469253534556433_6469143998722948548_n.jpg?resize=863%2C476&ssl=1"
+     data-desc="A dangerous deal draws self-exiled gangster Tommy Shelby back to his city. He's not looking for trouble — but in Small Heath, trouble is looking for him."
+     data-cast="Cillian Murphy, Rebecca Ferguson, Tim Roth"
+     data-genres="British, crime movies, drama movies"
+     data-rating="A"
+     data-advisory="violence, substances, language, nudity, tobacco use"
+     data-availability="https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/81319485?source=35"
+     data-trailer="https://www.youtube.com/watch?v=lcvUGs3xaDM&pp=ygUkcGVha3kgYmxpbmRlcnM6IGltbW9ydGFsIG1hbiB0cmFpbGVy"><div class="poster-img-container"><img src="https://i0.wp.com/streamingmovienight.com/wp-content/uploads/2026/03/646505535_1469253534556433_6469143998722948548_n.jpg?resize=863%2C476&ssl=1" alt="peaky blinders">
+            <div class="poster-info">
+            <h3>Peaky Blinders: The Immortal Man</h3>
+            <p>2026 • Drama/Vintage Crime • 6.8/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="How To Lose A Guy In 10 Days"
+     data-year="2003"
+     data-duration="1h 50m"
+     data-img="https://streamcoimg-a.akamaihd.net/000/390/618/390618-Banner-L2-794ccd06a39a5603e735d6ff6aac3ec8.jpeg"
+     data-desc="A player (Matthew McConaughey) bets his co-workers he can make a woman fall in love with him in just 10 days. But he bets on the wrong girl (Kate Hudson) -- a writer with her own agenda."
+     data-cast="Matthew McConaughley, Kate Hudson, Adam Goldberg"
+     data-genres="Romance, Humorous, Romantic"
+     data-rating="U/A 16+"
+     data-advisory="violence, sexual content, foul language, alcohol use, tobacco depictions"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/detail/0I16TO14VR6ABPT1SH1DZPW4HW"
+     data-trailer="https://www.youtube.com/watch?v=2ZMGk_Ml1fc&pp=ygUkaG93IHRvIGxvc2UgYSBndXkgaW4gMTAgZGF5cyB0cmFpbGVy"><div class="poster-img-container"><img src="https://streamcoimg-a.akamaihd.net/000/390/618/390618-Banner-L2-794ccd06a39a5603e735d6ff6aac3ec8.jpeg" alt="how to lose">
+            <div class="poster-info">
+            <h3>How To Lose A Guy In 10 Days</h3>
+            <p>2003 • Comedy/Romance • 6.5/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Interstellar"
+     data-year="2014"
+     data-duration="2h 49m"
+     data-img="https://c4.wallpaperflare.com/wallpaper/743/1018/523/interstellar-2014-wallpaper-preview.jpg"
+     data-desc="When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans."
+     data-cast="Matthew McConaughey, Anne Hathway, Jessica Chastain"
+     data-genres="Science Fiction, Adventure, Heavy"
+     data-rating="U/A 16+"
+     data-advisory="alcohol use, foul language, violence, Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.b4a9f7c6-5def-7e63-9aa7-df38a479333e?autoplay=0&ref_=atv_cf_strg_wb, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqzIKrUiJfulr7V1yCXLx5rFm_DAzVJbiIFw&s|https://www.hotstar.com/in/movies/interstellar/1971000531?utm_source=gwa ,https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/interstellar-2014/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3?action=play"
+     data-trailer="https://www.youtube.com/watch?v=zSWdZVtXT7E&pp=ygUUaW50ZXJzdGVsbGFyIHRyYWlsZXI%3D"><div class="poster-img-container"><img src="https://c4.wallpaperflare.com/wallpaper/743/1018/523/interstellar-2014-wallpaper-preview.jpg" alt="interstellar">
+            <div class="poster-info">
+            <h3>Interstellar</h3>
+            <p>2014 • Sci-fi/Adventure • 8.7/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="People We Meet On Vacation"
+     data-year="2026"
+     data-duration="1h 58m"
+     data-img="https://s2982.pcdn.co/wp-content/uploads/2025/09/PEOPLE-WE-MEET-ON-VACATION-promo.jpg.optimal.jpg"
+     data-desc="What if you met the right person at the wrong time? Two unlikely best friends and travel buddies wonder if they could be more in this charming rom-com."
+     data-cast="Emily Bader, Tom Blyth, Sarah Catherine Hook"
+     data-genres="US, Romantic Comedies, Comedy Movies"
+     data-rating="A"
+     data-advisory="Sexual content, nudity"
+     data-availability="https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/81764371?source=35"
+     data-trailer="https://www.youtube.com/watch?v=m1C9DTOUH5s&pp=ygUicGVvcGxlIHdlIG1lZXQgb24gdmFjYXRpb24gdHJhaWxlcg%3D%3D"><div class="poster-img-container"><img src="https://s2982.pcdn.co/wp-content/uploads/2025/09/PEOPLE-WE-MEET-ON-VACATION-promo.jpg.optimal.jpg" alt="people we meet on vacation">
+            <div class="poster-info">
+            <h3>People We Meet On Vacation</h3>
+            <p>2026 • Romance/Comedy • 6.6/10</p>
+       
+        </div> </div></div>
+            
+
+        </div>
+    </div>
+
+    <!-- ACTION & THRILLER -->
+
+    <div class="genre-row">
+        <h2>Action & Thriller</h2>
+        <div class="movie-list">
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Inception"
+     data-year="2010"
+     data-duration="2h 28m"
+     data-img="https://wallpapers.com/images/hd/inception-movie-poster-dream-is-real-9ei1rpyath620n92.jpg"
+     data-desc="Cobb steals information from his targets by entering their dreams. He is wanted for his alleged role in his wife's murder and his only chance at redemption is to perform a nearly impossible task"
+     data-cast="Ellen Page, Tom Hardy, Leonardo DiCaprio"
+     data-genres="Action, Adventure, Thoughtful"
+     data-rating="U/A 16+"
+     data-advisory="violence, foul language, alcohol use, substance use, Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.04a9f72c-f9c8-c4d1-f97b-6d7ad986a51f?autoplay=0&ref_=atv_cf_strg_wb, www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/inception/umc.cmc.6loas01ow0w4lkatxxloz7a6e?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqzIKrUiJfulr7V1yCXLx5rFm_DAzVJbiIFw&s|https://www.hotstar.com/in/movies/inception/1971000530?utm_source=gwa"
+     data-trailer="https://www.youtube.com/watch?v=YoHD9XEInc0&t=2s&pp=ygURaW5jZXB0aW9uIHRyYWlsZXI%3D"><div class="poster-img-container"><img src="https://wallpapers.com/images/hd/inception-movie-poster-dream-is-real-9ei1rpyath620n92.jpg" alt="Inception"> <div class="poster-info">
+            <h3>Inception</h3>
+            <p>2010 • Sci-fi/Action • 8.8/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Inglourious Basterds"
+     data-year="2009"
+     data-duration="2h 33m"
+     data-img="https://c4.wallpaperflare.com/wallpaper/481/231/583/inglourious-basterds-hd-wallpaper-wallpaper-preview.jpg"
+     data-desc="Brad Pitt leads a Nazi-scalping squad of American soldiers on a daring mission to take down the leaders of the Third Reich in this high-octane Quentin Tarantino WWII revenge fantasy."
+     data-cast="Brad Pitt, Mélanie Laurent, Christoph Waltz"
+     data-genres="Action, Drama, Thrilling"
+     data-rating="A"
+     data-advisory="violence, sexual content, foul language, alcohol use, tobacco depictions"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.95980428-8b70-4b3c-8bfc-e96cd0168307?autoplay=0&ref_=atv_cf_strg_wb, https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/70108777?source=35, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/inglourious-basterds/0-0-1z5477457?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=inglourious_basterds"
+     data-trailer="https://www.youtube.com/watch?v=KnrRy6kSFF0&pp=ygUaaW5nbG9yaW91cyBiYXN0ZXJkIHRyYWlsZXI%3D"><div class="poster-img-container"><img src="https://c4.wallpaperflare.com/wallpaper/481/231/583/inglourious-basterds-hd-wallpaper-wallpaper-preview.jpg" alt="Inglourious Bastards">
+                <div class="poster-info">
+            <h3>Inglourious Basterds</h3>
+            <p>2009 • War/Action • 8.4/10</p>
+          
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Dhurandhar"
+     data-year="2025"
+     data-duration="3h 25m"
+     data-img="https://cdn.district.in/movies-assets/images/cinema/_HorizontalDhurandhar-1b8dc980-ce83-11f0-af8c-6926695421f1.jpg"
+     data-desc="Over a decade-long mission, stoic yet lethal Hamza (Ranveer Singh) climbs the ranks of Karachi's underworld to tear down a ruthless extremist network."
+     data-cast="Ranveer Singh, Akshaye Khanna, Sanjay Dutt"
+     data-genres="Hindi-Language Movies, Bollywood Movies, Crime Movies"
+     data-rating="A"
+     data-advisory="violence, gore, suicide, tobacco use"
+     data-availability="https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/82156122?source=35"
+     data-trailer="https://www.youtube.com/watch?v=NHk7scrb_9I&pp=ygUSZGh1cmFuZGhhciB0cmFpbGVyhttps://www.youtube.com/watch?v=BKOVzHcjEIo&pp=ygUSZGh1cmFuZGhhciB0cmFpbGVy"><div class="poster-img-container"><img src="https://cdn.district.in/movies-assets/images/cinema/_HorizontalDhurandhar-1b8dc980-ce83-11f0-af8c-6926695421f1.jpg" alt="Dhurandhar">
+            <div class="poster-info">
+            <h3>Dhurandhar</h3>
+            <p>2025 • Action/Crime • 8.3/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="John Wick: Chapter 4"
+     data-year="2023"
+     data-duration="2h 49m"
+     data-img="https://img.englishcinemabarcelona.com/jE95Cy5ezJ0lBWxuJjTp_sYbUIVxugjqc8Usq3EtxMM/resize:fill:800:450:1:0/gravity:sm/aHR0cHM6Ly9leHBhdGNpbmVtYXByb2QuYmxvYi5jb3JlLndpbmRvd3MubmV0L2ltYWdlcy9hOTgzMzFlOS0zMzU4LTQ1YWEtODZkYi0zMTRiNGEyZTU0N2QuanBn.jpg"
+     data-desc="John Wick (Keanu Reeves) uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe and forces that turn old friends into foes."
+     data-cast="Keanu Reeves, Donnie Yen, Bill Skarsgård"
+     data-genres="Action, Suspense, Exciting"
+     data-rating="A"
+     data-advisory="violence, foul language, nudity, alcohol use, tobacco depictions, Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.e869d33e-f109-4c54-bdc4-818c4d597894?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/john-wick-chapter-4/umc.cmc.5qacjvwsjrto1bqr8bweu81r4?action=play"
+     data-trailer="https://www.youtube.com/watch?v=qEVUtrk8_B4&pp=ygUbam9obiB3aWNrIGNoYXB0ZXIgNCB0cmFpbGVy"><div class="poster-img-container"><img src="https://img.englishcinemabarcelona.com/jE95Cy5ezJ0lBWxuJjTp_sYbUIVxugjqc8Usq3EtxMM/resize:fill:800:450:1:0/gravity:sm/aHR0cHM6Ly9leHBhdGNpbmVtYXByb2QuYmxvYi5jb3JlLndpbmRvd3MubmV0L2ltYWdlcy9hOTgzMzFlOS0zMzU4LTQ1YWEtODZkYi0zMTRiNGEyZTU0N2QuanBn.jpg" alt="John Wick">
+            <div class="poster-info">
+            <h3>John Wick: Chapter 4</h3>
+            <p>2023 • Action/Adventure • 7.6/10</p>
+             </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Article 15"
+     data-year="2019"
+     data-duration="2h 10m"
+     data-img="https://www.heavenofhorror.com/wp-content/uploads/2019/09/article-15-review-1200x676.jpg"
+     data-desc="The grim realities of caste discrimination come to light as an entitled but upright city cop ventures into India’s heartland to investigate a murder."
+     data-cast="Ayushmann Khurrana, Nassar, Manoj Pahwa"
+     data-genres="Hindi-Language Movies, Crime Movies, Drama Movies"
+     data-rating="U/A 16+"
+     data-advisory="self-harm, violence, language, gore, sexual violence, tobacco use"
+     data-availability="https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/81154455?source=35"
+     data-trailer="https://www.youtube.com/watch?v=HKOJY0cU63E&pp=ygUSQVJUSUNMRSAxNSB0cmFpbGVy"><div class="poster-img-container"><img src="https://www.heavenofhorror.com/wp-content/uploads/2019/09/article-15-review-1200x676.jpg" alt="Article 15">
+             <div class="poster-info">
+            <h3>Article 15</h3>
+            <p>2019 • Action/Crime • 8.1/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Guilty"
+     data-year="2021"
+     data-duration="1h 30m"
+     data-img="https://www.acmodasi.in/amdb/images/movie/f/c/the-guilty-2021-92495z.jpg"
+     data-desc="A troubled police detective assigned to 911 operator duty scrambles to save a distressed caller during a harrowing day of revelations — and reckonings."
+     data-cast="Jake Gyllenhaal, Ethan Hawke, Riley Keough"
+     data-genres="US, Crime Movies, Drama Movies"
+     data-rating="U/A 16+"
+     data-advisory="Language"
+     data-availability="https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/81345983?source=35"
+     data-trailer="https://www.youtube.com/watch?v=NaB_ERMAZu4&pp=ygUSdGhlIGd1aWx0eSB0cmFpbGVy"><div class="poster-img-container"><img src="https://www.acmodasi.in/amdb/images/movie/f/c/the-guilty-2021-92495z.jpg" alt="The guilty">
+            <div class="poster-info">
+            <h3>The Guilty</h3>
+            <p>2021 • Crime/Thriller • 6.3/10</p>
+            </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Peaky Blinders: The Immortal Man"
+     data-year="2026"
+     data-duration="1h 54m"
+     data-img="https://i0.wp.com/streamingmovienight.com/wp-content/uploads/2026/03/646505535_1469253534556433_6469143998722948548_n.jpg?resize=863%2C476&ssl=1"
+     data-desc="A dangerous deal draws self-exiled gangster Tommy Shelby back to his city. He's not looking for trouble — but in Small Heath, trouble is looking for him."
+     data-cast="Cillian Murphy, Rebecca Ferguson, Tim Roth"
+     data-genres="British, crime movies, drama movies"
+     data-rating="A"
+     data-advisory="violence, substances, language, nudity, tobacco use"
+     data-availability="https://images.ctfassets.net/y2ske730sjqp/5QQ9SVIdc1tmkqrtFnG9U1/de758bba0f65dcc1c6bc1f31f161003d/BrandAssets_Logos_02-NSymbol.jpg?w=940|https://www.netflix.com/watch/81319485?source=35"
+     data-trailer="https://www.youtube.com/watch?v=lcvUGs3xaDM&pp=ygUkcGVha3kgYmxpbmRlcnM6IGltbW9ydGFsIG1hbiB0cmFpbGVy"><div class="poster-img-container"><img src="https://i0.wp.com/streamingmovienight.com/wp-content/uploads/2026/03/646505535_1469253534556433_6469143998722948548_n.jpg?resize=863%2C476&ssl=1" alt="peaky blinders">
+            <div class="poster-info">
+            <h3>Peaky Blinders: The Immortal Man</h3>
+            <p>2026 • Drama/Vintage Crime • 6.8/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Kingsman: The Secret Service"
+     data-year="2014"
+     data-seasons="2h 3m"
+     data-img="https://tonguetiedstudent.wordpress.com/wp-content/uploads/2017/12/gemme-reviews-kingsman-secret-service.png"
+     data-desc="When Gary Unwin meets suave agent Harry Hart, he realizes his great potential and enlists Gary as a trainee in the secret service."
+     data-cast="Colin Firth, Taron Egerton, Samuel L. Jackson"
+     data-genres="Action, Mystery, Spy, Conspiracy"
+     data-rating="U/A 16+"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=m4NCribDx4U&pp=ygUka2luZ3NtYW46IHRoZSBzZWNyZXQgc2VydmljZSB0cmFpbGVy"><div class="poster-img-container"><img src="https://tonguetiedstudent.wordpress.com/wp-content/uploads/2017/12/gemme-reviews-kingsman-secret-service.png" alt="Kingsman">
+            <div class="poster-info">
+            <h3>Kingsman: The Secret Service</h3>
+            <p>2014 • Action/Comedy • 7.7/10</p>
+           
+        </div> </div>
+            </a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Hunger Games: Catching Fire"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://w0.peakpx.com/wallpaper/1004/154/HD-wallpaper-the-hunger-games-catching-fire-2013-poster-red-wings-movie-the-hunger-games-black-fantasy-bird-catching-fire.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Action/Sci-fi"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=UJrghaPJ0RY&t=16s&pp=ygUQc2NyZWFtIDcgdHJhaWxlctIHCQneCgGHKiGM7w%3D%3Dn"><div class="poster-img-container"><img src="https://w0.peakpx.com/wallpaper/1004/154/HD-wallpaper-the-hunger-games-catching-fire-2013-poster-red-wings-movie-the-hunger-games-black-fantasy-bird-catching-fire.jpg" alt="hunger games">
+            <div class="poster-info">
+            <h3>The Hunger Games: Catching Fire</h3>
+            <p>2013 • Action/Sci-fi • 7.5/10</p>
+        </div> </div>
+            </div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Good Nurse"
+     data-year="2022"
+     data-seasons="1h 54m"
+     data-img="https://www.acmodasi.in/amdb/images/movie/2/z/the-good-nurse-2022-94870.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Sci-fi/Action"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=UJrghaPJ0RY&t=16s&pp=ygUQc2NyZWFtIDcgdHJhaWxlctIHCQneCgGHKiGM7w%3D%3Dn"><div class="poster-img-container"><img src="https://www.acmodasi.in/amdb/images/movie/2/z/the-good-nurse-2022-94870.jpg" alt="The good nurse">
+            <div class="poster-info">
+            <h3>The Good Nurse</h3>
+            <p>2022 • Crime/Thriller • 6.8/10</p>
+        </div> </div>
+            </div>
+            
+
+        </div>
+    </div>
+
+    <!-- COMEDY -->
+
+    <div class="genre-row">
+        <h2>Comedy</h2>
+        <div class="movie-list">
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="White Chicks"
+     data-year="2004"
+     data-seasons="1h 54m"
+     data-img="https://resizer-acm.eco.astro.com.my/tr:w-3840,q:75/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/IVPVodImages/IVP(STB_OTT_STV)_IRVRN_100anniversary_IVP_LAND_917x516_2E183_2025630_1151.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Comedy/Crime"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=aeVkbNka9HM&pp=ygUUd2hpdGUgY2hpY2tzIHRyYWlsZXLSBwkJwwoBhyohjO8%3D"><div class="poster-img-container"><img src="https://resizer-acm.eco.astro.com.my/tr:w-3840,q:75/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/IVPVodImages/IVP(STB_OTT_STV)_IRVRN_100anniversary_IVP_LAND_917x516_2E183_2025630_1151.jpg" alt="White chicks"> <div class="poster-info">
+            <h3>White Chicks</h3>
+            <p>2004 • Comedy/Crime • 5.9/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="3 Idiots"
+     data-year="2009"
+     data-seasons="1h 54m"
+     data-img="https://www.tallengestore.com/cdn/shop/products/7381746090164A_a4692ab0-dd8a-491d-8c7e-d42c7485b70d.jpg?v=1683929480"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Comedy/Romance"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=K0eDlFX9GMc&pp=ygUQMyBpZGlvdHMgdHJhaWxlcg%3D%3D"><div class="poster-img-container"><img src="https://www.tallengestore.com/cdn/shop/products/7381746090164A_a4692ab0-dd8a-491d-8c7e-d42c7485b70d.jpg?v=1683929480" alt="3 idiots">
+                <div class="poster-info">
+            <h3>3 Idiots</h3>
+            <p>2009 • Comedy/Romance • 8.4/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Scary Movie"
+     data-year="2000"
+     data-seasons="1h 54m"
+     data-img="https://m.media-amazon.com/images/M/MV5BYWFkYjgxNzEtYTZlZS00MDRmLWEzYmQtMDk2NzY4MTQyNjA2XkEyXkFqcGc@._V1_.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Comedy"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=SzpGYrrcJZw&pp=ygUTc2NhcnkgbW92aWUgdHJhaWxlcg%3D%3D"><div class="poster-img-container"><img src="https://m.media-amazon.com/images/M/MV5BYWFkYjgxNzEtYTZlZS00MDRmLWEzYmQtMDk2NzY4MTQyNjA2XkEyXkFqcGc@._V1_.jpg" alt="Scary Movie">
+            <div class="poster-info">
+            <h3>Scary Movie</h3>
+            <p>2000 • Horror/Comedy • 6.3/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="PK"
+     data-year="2014"
+     data-seasons="1h 54m"
+     data-img="https://wallpapercave.com/wp/wp7388109.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Comedy/Sci-fi"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=SOXWc32k4zA&pp=ygUKcGsgdHJhaWxlcg%3D%3Dhttps://www.youtube.com/watch?v=SOXWc32k4zA&pp=ygUKcGsgdHJhaWxlcg%3D%3D"><div class="poster-img-container"><img src="https://wallpapercave.com/wp/wp7388109.jpg" alt="pk">
+            <div class="poster-info">
+            <h3>PK</h3>
+            <p>2014 • Comedy/Sci-fi • 8.1/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Laapataa Ladies"
+     data-year="2023"
+     data-seasons="1h 54m"
+     data-img="https://i.ytimg.com/vi/tF1JN2pT_sM/maxresdefault.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Comedy/Drama"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=sm8t7aW5_4s&pp=ygUWbGFhcGF0YSBsYWRpZXMgdHJhaWxlcg%3D%3D"><div class="poster-img-container"><img src="https://i.ytimg.com/vi/tF1JN2pT_sM/maxresdefault.jpg" alt="Laapata ladies">
+             <div class="poster-info">
+            <h3>Laapataa Ladies</h3>
+            <p>2023 • Comedy/Drama • 8.3/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Jolly LLB 3"
+     data-year="2025"
+     data-seasons="1h 54m"
+     data-img="https://assets-in.bmscdn.com/discovery-catalog/events/et00450799-nsqhuynlsr-landscape.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Comedy/Drama"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=eSgJ8PfSUSk&pp=ygUTam9sbHkgbGxiIDMgdHJhaWxlcg%3D%3D"><div class="poster-img-container"><img src="https://assets-in.bmscdn.com/discovery-catalog/events/et00450799-nsqhuynlsr-landscape.jpg" alt="jolly llb 3">
+            <div class="poster-info">
+            <h3>Jolly LLB 3</h3>
+            <p>2025 • Comedy/Drama • 6.5/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Forrest Grump"
+     data-year="1994"
+     data-seasons="1h 54m"
+     data-img="https://thumbnails.cbsig.net/_x/w1200/CBS_Production_Entertainment_VMS/2021/07/16/1922593859799/FRRST_SAlone_16_9_1920x1080_1223630_1920x1080.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Comedy/Romance"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=bLvqoHBptjg&pp=ygUVZm9ycmVzdCBncnVtcCB0cmFpbGVy"><div class="poster-img-container"><img src="https://thumbnails.cbsig.net/_x/w1200/CBS_Production_Entertainment_VMS/2021/07/16/1922593859799/FRRST_SAlone_16_9_1920x1080_1223630_1920x1080.jpg" alt="Forrest grump">
+            <div class="poster-info">
+            <h3>Forrest Grump</h3>
+            <p>1994 • Comedy/Romance • 8.8/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Stree"
+     data-year="2018"
+     data-seasons="1h 54m"
+     data-img="https://wallpapercave.com/wp/wp9360012.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Comedy"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=gzeaGcLLl_A&pp=ygUNc3RyZWUgdHJhaWxlcg%3D%3D"><div class="poster-img-container"><img src="https://wallpapercave.com/wp/wp9360012.jpg" alt="stree">
+            <div class="poster-info">
+            <h3>Stree</h3>
+            <p>2018 • Horror/Comedy • 7.5/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Golmaal Again"
+     data-year="2017"
+     data-seasons="1h 54m"
+     data-img="https://images.indianexpress.com/2020/06/golmaal-again759.jpg?w=600"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Comedy/Action"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=VgQUwsUHdqc&pp=ygUVZ29sbWFhbCBhZ2FpbiB0cmFpbGVy"><div class="poster-img-container"><img src="https://images.indianexpress.com/2020/06/golmaal-again759.jpg?w=600" alt="golmaal again">
+            <div class="poster-info">
+            <h3>Golmaal Again</h3>
+            <p>2017 • Comedy/Action • 5/10</p>
+        </div> </div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Bhool Bhulaiyaa"
+     data-year="2007"
+     data-seasons="1h 54m"
+     data-img="https://stat4.bollywoodhungama.in/wp-content/uploads/2016/03/50352097.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Sci-fi/Action"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ss-7iGf1xE8&pp=ygUdYmhvb2wgYmh1bGFpeWFhIG1vdmllIHRyYWlsZXI%3D"><div class="poster-img-container"><img src="https://stat4.bollywoodhungama.in/wp-content/uploads/2016/03/50352097.jpg" alt="Bhool Bhoolayia">
+            <div class="poster-info">
+            <h3>Bhool Bhulaiyaa</h3>
+            <p>2007 • Horror/Comedy • 7.5/10</p>
+        </div> </div></div>
+            
+
+        </div>
+    </div>
+
+    <!-- ROMANCE -->
+
+    <div class="genre-row">
+        <h2>Romance</h2>
+        <div class="movie-list">
+            <div class="item" onclick="openMovieDetails(this)"
+            data-title="Pride and Prejudice"
+     data-year="2005"
+     data-seasons="2h 9m"
+     data-img="https://64.media.tumblr.com/8f962cc0c1daed5c2e066a8a591e1d62/95805382f5d4f526-22/s1280x1920/308d14eed7c8e120dec9d11663f68710031065fd.png"
+     data-desc="When headstrong Elizabeth Bennet meets the aloof and arrogant Mr. Darcy, they must overcome their first impressions to find love in Regency-era England."
+     data-cast="Keira Knightley, Matthew Macfadyen, and Brenda Blethyn"
+     data-genres="Drama,Romantic,British"
+     data-rating="U/A 13+"
+     data-advisory="Sex & Nudity"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=1dYv5u6v55Y&pp=ygUhcHJpZGUgYW5kIHBlcmp1ZGljZSBtb3ZpZSB0cmFpbGVy"><div class="poster-img-container"><img src="https://64.media.tumblr.com/8f962cc0c1daed5c2e066a8a591e1d62/95805382f5d4f526-22/s1280x1920/308d14eed7c8e120dec9d11663f68710031065fd.png" alt="Pride and prejudice"> 
+            <div class="poster-info">
+            <h3>Pride & Prejudice</h3>
+            <p>2005 • Romance/Comedy • 7.8/10</p>
+        </div></div></a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+            data-title="Just Like Heaven"
+     data-year="2005"
+     data-seasons="1h 35m"
+     data-img="https://www.usj.edu.lb/intranet/actu/imag_actu_thb/avenir_10477.jpg"
+     data-desc="A lonely architect finds an amazing apartment, only to discover it's haunted by the spirit of the previous tenant, an overachieving doctor."
+     data-cast="Starring: Reese Witherspoon, Mark Ruffalo, and Donal Logue"
+     data-genres="Comedy,Romantic"
+     data-rating="U/A 13+"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=hW2jkBQO_UE&pp=ygUYanVzdCBsaWtlIGhlYXZlbiB0cmFpbGVy"><div class="poster-img-container"><img src="https://www.usj.edu.lb/intranet/actu/imag_actu_thb/avenir_10477.jpg" alt="just like heaven">
+                <div class="poster-info">
+            <h3>Just Like Heaven</h3>
+            <p>2005 • Comedy/Romance • 6.7/10</p>
+           
+        </div></div></a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+            data-title="Om Shanti Om"
+     data-year="2007"
+     data-seasons="2h 42m"
+     data-img="https://wallpapercave.com/wp/wp7748938.jpg"
+     data-desc="In the 1970s, Om, an aspiring actor, is murdered, but is immediately reincarnated into the present day. He attempts to discover the mystery of his demise and find Shanti, the love of his previous life."
+     data-cast="Starring: Shah Rukh Khan, Deepika Padukone, and Shreyas Talpade"
+     data-genres="Drama,Romantic,Bollywood"
+     data-rating="U/A 16+"
+     data-advisory="Violence,Alcohol/Smoking"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=9oeGoQGt7Ao&pp=ygUUb20gc2hhbnRpIG9tIHRyYWlsZXI%3D"><div class="poster-img-container"><img src="https://wallpapercave.com/wp/wp7748938.jpg" alt="om shanti om">
+            <div class="poster-info">
+            <h3>Om Shanti Om</h3>
+            <p>2007 • Romance/Comedy • 6.8/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+            data-title="The NoteBook"
+     data-year="2004"
+     data-seasons="2h 42m"
+     data-img="https://cfylm.co.uk/wp-content/uploads/2025/12/The-Notebook-landscape.jpg"
+     data-desc="After falling in love, a young couple separates due to class differences — only to reunite years later and confront their enduring feelings."
+     data-cast="Starring: Ryan Gosling, Rachel McAdams, and James Garner"
+     data-genres="Drama,Romantic"
+     data-rating="A"
+     data-advisory="Nudity"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=BjJcYdEOI0k&pp=ygUUVGhlIG5vdGVib29rIHRyYWlsZXI%3D"><div class="poster-img-container"><img src="https://cfylm.co.uk/wp-content/uploads/2025/12/The-Notebook-landscape.jpg" alt="The notebook">
+            <div class="poster-info">
+            <h3>The Notebook</h3>
+            <p>2004 • Romance/Drama • 7.8/10</p>
+            
+        </div> </div>
+            </div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="How To Lose A Guy In 10 Days"
+     data-year="2003"
+     data-seasons="1h 54m"
+     data-img="https://streamcoimg-a.akamaihd.net/000/390/618/390618-Banner-L2-794ccd06a39a5603e735d6ff6aac3ec8.jpeg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Comedy/Romance"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=2ZMGk_Ml1fc&pp=ygUkaG93IHRvIGxvc2UgYSBndXkgaW4gMTAgZGF5cyB0cmFpbGVy"><div class="poster-img-container"><img src="https://streamcoimg-a.akamaihd.net/000/390/618/390618-Banner-L2-794ccd06a39a5603e735d6ff6aac3ec8.jpeg" alt="how to lose">
+            <div class="poster-info">
+            <h3>How To Lose A Guy In 10 Days</h3>
+            <p>2003 • Comedy/Romance • 6.5/10</p>
+        </div> </div></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=I7c1etV7D7g&pp=ygUPdGl0YW5pYyB0cmFpbGVy" target="_blank" class="movie-link"><div class="poster-img-container"><img src="https://wallpapercave.com/wp/wp12930848.jpg" alt="titanic">
+            <div class="poster-info">
+            <h3>Titanic</h3>
+            <p>1997 • Romance/Adventure • 8/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=PsD0NpFSADM&pp=ygUaNTAwIGRheXMgb2Ygc3VtbWVyIHRyYWlsZXLSBwkJwwoBhyohjO8%3D" target="_blank" class="movie-link"><div class="poster-img-container"><img src="https://wallpapercave.com/wp/wp3050967.jpg" alt="500 days of summer">
+            <div class="poster-info">
+            <h3>(500) Days of Summer</h3>
+            <p>2009 • Comedy/Romance • 7.6/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=oIZ4U21DRlM&pp=ygUMZGRsaiB0cmFpbGVy" target="_blank" class="movie-link"><div class="poster-img-container"><img src="https://img.buzzfeed.com/buzzfeed-static/static/2015-10/20/3/enhanced/webdr13/original-22596-1445325601-1.jpg?downsize=700%3A%2A&output-quality=auto&output-format=auto" alt="ddlj">
+            <div class="poster-info">
+            <h3>Dilwale Dulhania Le Jayenge</h3>
+            <p>1995 • Romance/Musical • 8/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=T0MmkG_nG1U&pp=ygUVbWUgYmVmb3JlIHlvdSB0cmFpbGVy" target="_blank" class="movie-link"><div class="poster-img-container"><img src="https://wallpapercave.com/wp/wp2274593.jpg" alt="me before you">
+            <div class="poster-info">
+            <h3>Me Before You</h3>
+            <p>2016 • Romance/Drama • 7.4/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=J9DzAjOe7sY&pp=ygUSMjcgZHJlc3NlcyB0cmFpbGVy0gcJCcMKAYcqIYzv" target="_blank" class="movie-link"><div class="poster-img-container"><img src="https://s.yimg.com/ny/api/res/1.2/KwK_v0rmmVN4lzL0PbTqWg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTIwNDg7aD0xMTUyO2NmPXdlYnA-/https://media.zenfs.com/en/comingsoon_net_477/f0799f435a6ce59703dbcc155f24dfd3" alt="27 dresses">
+            <div class="poster-info">
+            <h3>27 Dresses</h3>
+            <p>2008 • Romance/Comedy • 6.1/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            
+
+        </div>
+    </div>
+
+    <!-- HORROR -->
+     <div class="genre-row">
+        <h2>Horror</h2>
+        <div class="movie-list">
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Conjuring"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ejMMn0t58Lc&pp=ygUVVGhlIGNvbmp1cmluZyB0cmFpbGVy"><div class="poster-img-container"><img src="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720" alt="conjuring"> <div class="poster-info">
+            <h3>The Conjuring</h3>
+            <p>2013 • Horror/Mystery • 7.5/10</p>
+        </div></div></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Conjuring"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ejMMn0t58Lc&pp=ygUVVGhlIGNvbmp1cmluZyB0cmFpbGVy"><a href="https://www.youtube.com/watch?v=OpThntO9ixc&pp=ygUPd2VhcG9ucyB0cmFpbGVy" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://img.englishcinemaparis.com/ORV_hoMbgZj2zPmnRjT_t9UqEg3F1EDdrUpa2Ic9pbM/resize:fill:800:450:1:0/gravity:sm/aHR0cHM6Ly9leHBhdGNpbmVtYXByb2QuYmxvYi5jb3JlLndpbmRvd3MubmV0L2ltYWdlcy81NjQ5NWY1ZC1iMWRhLTRkY2YtOWVhYy02YTExMWRkZjFhY2UuanBn.jpg" alt="weapons">
+                <div class="poster-info">
+            <h3>Weapons</h3>
+            <p>2025 • Horror/Mystery • 7.4/10</p>
+      
+        </div></div></a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Conjuring"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ejMMn0t58Lc&pp=ygUVVGhlIGNvbmp1cmluZyB0cmFpbGVy"><a href="https://youtu.be/3eGP6im8AZA?si=phVj_KgP5ejODJGA" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://images.contentstack.io/v3/assets/blt13adb7e2033fcee5/blt5c1869e768a439cb/692f9ea653814548505ed456/TheBlackPhone_keyart_mobile_3840x2160.jpg?width=2560" alt="Black Phone">
+            <div class="poster-info">
+            <h3>Black Phone</h3>
+            <p>2022 • Horror/Suspense • 6.9/10</p>
+        
+        </div></div></a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Conjuring"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ejMMn0t58Lc&pp=ygUVVGhlIGNvbmp1cmluZyB0cmFpbGVy"><a href="https://youtu.be/8aulMPhE12g?si=Fqv81GS4J3uO14Gn" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ZRoss6uF6IJfL0XRFUBXYz2lqGtyfARcCQ&s" alt="Frankenstein">
+            <div class="poster-info">
+            <h3>Frankenstein</h3>
+            <p>2025 • Horror/Drama • 7.5/10</p>
+    
+        </div> </div>
+            </a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Conjuring"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ejMMn0t58Lc&pp=ygUVVGhlIGNvbmp1cmluZyB0cmFpbGVy"><a href="https://youtu.be/BU2eYAO31Cc?si=lF7VN93cHr53mf-F" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://wallpapers.com/images/hd/the-exorcist-film-poster-f69rptkyultqrtnr.jpg" alt="The Exorcist">
+            <div class="poster-info">
+            <h3>The Exorcist</h3>
+            <p>1973 • Psychological Horror• 8.1/10</p>
+      
+        </div> </div>
+            </a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Conjuring"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ejMMn0t58Lc&pp=ygUVVGhlIGNvbmp1cmluZyB0cmFpbGVy"><a href="https://youtu.be/zuZnRUcoWos?si=gVbaCRRXv_meYX_N" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://wallpapers.com/images/hd/insidious-dalton-poster-oxc8bz0d41bhgrd5.jpg" alt="insidious">
+            <div class="poster-info">
+            <h3>Insidious</h3>
+            <p>2010 • Horror/Mystery • 6.8/10</p>
+        
+        </div> </div>
+            </a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Conjuring"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ejMMn0t58Lc&pp=ygUVVGhlIGNvbmp1cmluZyB0cmFpbGVy"><a href="https://youtu.be/UWMzKXsY9A4?si=V_wyknGr0_tg0jXd" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVy6CDWZN-h8mfihoxuH6M8Zc6JD2VJlCnw&s" alt="Final Destination">
+            <div class="poster-info">
+            <h3>Final Destination:Bloodlines</h3>
+            <p>2025 • Horror/Thriller • 6.7/10</p>
+          
+        </div> </div>
+            </a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="The Conjuring"
+     data-year="2013"
+     data-seasons="1h 54m"
+     data-img="https://ntvb.tmsimg.com/assets/p9379266_v_h10_ab.jpg?w=1280&h=720"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Mystery"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://www.youtube.com/watch?v=ejMMn0t58Lc&pp=ygUVVGhlIGNvbmp1cmluZyB0cmFpbGVy"><a href="https://youtu.be/fN5j1MtGO2Q?si=6VujFzo9_HLcp3bk" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://epic-pictures.com/up_films/Terrifier-still-1519839809-Terrifier_WebImage.jpg" alt="Terrifier">
+            <div class="poster-info">
+            <h3>Terrifier</h3>
+            <p>2016 • Horror/Splasher • 5.5/10</p>
+           
+        </div> </div>
+            </a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Bulbbul"
+     data-year="2020"
+     data-seasons="1h 54m"
+     data-img="https://www.heavenofhorror.com/wp-content/uploads/2020/06/bulbbul-netflix-review-1200x676.jpg"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Thriller"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://youtu.be/4MGReT9-cAg?si=bfiOBnhotOmZ7k99"><div class="poster-img-container"><img src="https://www.heavenofhorror.com/wp-content/uploads/2020/06/bulbbul-netflix-review-1200x676.jpg" alt="Bulbbul">
+            <div class="poster-info">
+            <h3>Bulbbul</h3>
+            <p>2020 • Horror/Thriller • 6.1/10</p>
+            
+        </div> </div>
+            </a></div>
+            <div class="item" onclick="openMovieDetails(this)"
+     data-title="Scream"
+     data-year="1996"
+     data-seasons="1h 54m"
+     data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh1Cz44RcNsbeycysrQhMoDOK9NhWvW-_18A&s"
+     data-desc="When a new Ghostface killer emerges in the quiet town where Sidney has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, she must face the horrors of her past to put an end to the bloodshed once and for all."
+     data-cast="Neve Campbell, Courteney Cox, Isabel May, David Arquette"
+     data-genres="Horror/Slasher"
+     data-rating="A"
+     data-advisory="Flashing lights and strobing patterns might affect photosensitive viewers"
+     data-availability="https://ssl.gstatic.com/kpui/watch/amazon_prime_40x40.png|https://www.primevideo.com/dp/amzn1.dv.gti.ca2b77ec-3eae-489f-b28c-3dc98d189007?autoplay=0&ref_=atv_cf_strg_wb, https://www.macworld.com/wp-content/uploads/2025/10/old-apple-tv-logo-1.jpg?quality=50&strip=all&w=1024|https://tv.apple.com/in/movie/scream-7/umc.cmc.5ixcl8t6tpioajy76jxjh31ro?action=play, https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjgXNgb0na9kx9XAot7aSWyiIuYtpYy31DEA&s|https://www.zee5.com/movies/details/scream-7/0-0-1z5942553?utm_source=google_web&utm_medium=watchaction&utm_campaign=google_watch&utm_content=scream_7 "
+     data-trailer="https://youtu.be/U0LETmDvuXc?si=S9YNZIhkXJrZ3xNZ"><div class="poster-img-container"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh1Cz44RcNsbeycysrQhMoDOK9NhWvW-_18A&s" alt="Scream">
+            <div class="poster-info">
+            <h3>Scream</h3>
+            <p>1996• Horror/Slasher • 7.4/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+        </div>
+    </div>
+
+    <!-- Sci-Fi -->
+
+    <div class="genre-row">
+        <h2>Sci-Fi</h2>
+        <div class="movie-list">
+            <div class="item"><a href="https://www.youtube.com/watch?v=ej3ioOneTy8&pp=ygUTdGhlIG1hcnRpYW4gdHJhaWxlcg%3D%3D" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://wallpapers.com/images/featured/the-martian-u9lthj1y367lwlxv.jpg" alt="The martian"> <div class="poster-info">
+            <h3>The Martian</h3>
+            <p>2015 • Sci-Fi/Adventure • 8/10</p>
+            <span>Click to watch trailer</span>
+        </div></div></a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=zSWdZVtXT7E&pp=ygUUaW50ZXJzdGVsbGFyIHRyYWlsZXI%3D" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://c4.wallpaperflare.com/wallpaper/743/1018/523/interstellar-2014-wallpaper-preview.jpg" alt="interstellar">
+                <div class="poster-info">
+            <h3>Interstellar</h3>
+            <p>2014 • Sci-Fi/Adventure • 8.7/10</p>
+            <span>Click to watch trailer</span>
+        </div></div></a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=7BWWWQzTpNU&pp=ygUSUGFzc2VuZ2VycyB0cmFpbGVy" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://spartanspeaks.com/wp-content/uploads/2017/01/horizontal-resized.jpg" alt="Passengers">
+            <div class="poster-info">
+            <h3>Passengers</h3>
+            <p>2016 • Sci-Fi/Romance • 7/10</p>
+            <span>Click to watch trailer</span>
+        </div></div></a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=9ix7TUGVYIo&pp=ygUObWF0cml4IHRyYWlsZXI%3D" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://filmyfool.com/wp-content/uploads/2022/03/The-Matrix-Resurrections-International-Poster-Header.jpeg" alt="The matrix">
+            <div class="poster-info">
+            <h3>The Matrix Resurrections</h3>
+            <p>2021 • Action/Sci-Fi• 5.6/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=xxG-YfedrfU&pp=ygUWcHJlZGVzdGluYXRpb24gdHJhaWxlcg%3D%3D" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://m.media-amazon.com/images/S/pv-target-images/840703b556af1f16503ff03b392666b9e250c255ec71078fe46549839f8d1af1.jpg" alt="Predestination">
+            <div class="poster-info">
+            <h3>Predestination</h3>
+            <p>2014 • Sci-Fi/Thriller • 7.4/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=5PSNL1qE6VY&pp=ygUOYXZhdGFyIHRyYWlsZXI%3D" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://p9blog.blob.core.windows.net/media/Default/blog-post-assets/images/avatar-movie-poster.jpg" alt="avatar">
+            <div class="poster-info">
+            <h3>Avatar</h3>
+            <p>2009 • Sci-Fi/Action • 7.9/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=oxy8udgWRmo&pp=ygUSdGVybWluYXRvciB0cmFpbGVy" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://images.squarespace-cdn.com/content/v1/54e310f0e4b0f4a6ba3ac899/1580917660126-AY2Y0XQJUQD6WW1TBTHI/ezgif-3-fc4e954a8837.jpg" alt="the terminator">
+            <div class="poster-info">
+            <h3>Terminator: Dark Fate</h3>
+            <p>2019 • Action/Sci-Fi • 6.2/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=IE8HIsIrq4o&pp=ygUYdGhlIGFkYW0gcHJvamVjdCB0cmFpbGVy" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://kelvinsmusings.com/wp-content/uploads/2022/03/images-4.jpeg" alt="the adam project">
+            <div class="poster-info">
+            <h3>The Adam Project</h3>
+            <p>2022 • Sci/Fi/Action • 6.7/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=B1E7h3SeMDk&pp=ygUZaW5kZXBlbmRlbmNlIGRheSAgdHJhaWxlcg%3D%3D" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://lh6.googleusercontent.com/proxy/Ftf9mb7n2sJ3Iw7PMeR2W3r_psEuF4esf0_EYvQavvP-qGxOKUMHGaKLJCYpstwtph3tD0B3fdGV7r6EGxcVb2vmYHYsw16ea_6cnEBtHJzUmcmFiyYIwKf6HaREl7_oEQ4" alt="Independence day">
+            <div class="poster-info">
+            <h3>Independence Day</h3>
+            <p>1996 • Sci-Fi/Action • 7/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+            <div class="item"><a href="https://www.youtube.com/watch?v=LdOM0x0XDMo&pp=ygUNdGVuZXQgdHJhaWxlcg%3D%3D" target="_blank" class="poster-link"><div class="poster-img-container"><img src="https://images.squarespace-cdn.com/content/v1/5e1f0187d17eee43e64faa27/1597332912040-356IGUJLZ314MXR1NX5K/tenet-movie-poster-01-700x400-1.jpg" alt="tenet">
+            <div class="poster-info">
+            <h3>Tenet</h3>
+            <p>2020 • Action/Sci-Fi • 7.3/10</p>
+            <span>Click to watch trailer</span>
+        </div> </div>
+            </a></div>
+        </div>
+    </div>
+    
+    </div>
+ </main>
+
+
+    
+<!-- FOOTER SECTION -->
+<footer class="footer">
+    <!-- LEFT SIDE -->
+    <div class="content">
+        <div class="footer-section l">
+            <h2>Cine<span>Bot</span></h2>
+            <p>Your AI-powered cinema companion. Discover movies and TV shows tailored to your taste.</p>
+        </div>
+
+        <div class="footer-section links">
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">My List</a></li>
+                <li><a href="#">sign-in/login</a></li>
+            </ul>
+        </div>
+
+<!-- FEEDBACK -->
+        <div class="footer-section feedback">
+            <h3>Give us Feedback</h3>
+            <div class="rating">
+                <span class="star" data-value="1">★</span>
+                <span class="star" data-value="2">★</span>
+                <span class="star" data-value="3">★</span>
+                <span class="star" data-value="4">★</span>
+                <span class="star" data-value="5">★</span>
+            </div>
+            <textarea id="feedbackText" placeholder="Tell us how we can improve..."></textarea>
+            <button id="submitFeedback" class="btn-submit">Submit</button>
+            <p id="thanksMessage" style="display:none; color:rgb(166, 77, 121); margin-top:10px;">Thanks for your feedback!</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 CineBot Project</p>
+    </div>
+</footer>
+
+<!-- Movie Details -->
+
+<div id="movieDetails" class="modal-overlay">
+    <div class="modal-content">
+        <span class="close-details">&times;</span>
+
+       
+        <div class="modal-header">
+            <img src="" alt="" id="movieImg">
+
+            <div class="modal-gradient"></div>
+            <div class="header-overlay-content">
+                <h1 id="movieTitle">Movie Title</h1>
+                <div class="main-actions">
+                    <a id="trailerLink" href="#" target="_blank">
+                        <button class="btn-play">▶ Watch Trailer</button>
+                    </a>
+                    <button id="addToListBtn" class="btn-circle">+</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="modal-body">
+            <div class="info-grid">
+                <!-- Left Column -->
+                <div class="info-left">
+                    <div class="meta-row">
+                        <span id="movieYear"></span>
+                        <span id="movieDuration"></span>
+                        <span class="badge-hd">HD</span>
+                    </div>
+                    <div class="rating-row">
+                        <span id="rating" class="rating-box"></span>
+                        <span id="Advisory"></span>
+                    </div>
+                    <p id="movieDescription" class="synopsis">
+                    </p>
+                </div>
+
+                <!-- Right Column -->
+                <div class="info-right">
+                    <p><span>Cast:</span> <span id="Cast"></span></p>
+                    <p><span>Genres:</span> <span id="Genres"></span></p>
+
+                    <div class="availability-section">
+                    <p><span>Available On:</span></p>
+                   <div id="movieLinks" class="platform-logos"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Section -->
+            <div class="review-section">
+                <h3>Write a Review</h3>
+                <textarea id="userReview" placeholder="What did you think of this movie?"></textarea>
+                <button id="submitReviewBtn" class="btn-submit">Submit Review</button>
+
+                <div id="reviewsDisplay">
+        <h4>User Reviews</h4>
+        <div id="reviewsContainer"></div>
+    </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Login Page -->
+<div id="loginModal" class="modal-overlay">
+    <div class="modal-content login-box">
+        <span class="close-login">&times;</span>
+        <h2>Sign In</h2>
+        <form id="loginForm">
+            <input type="email" id="userEmail" placeholder="Email or mobile number" required>
+            <input type="password" id="userPass" placeholder="Password" required>
+            <button type="submit" class="btn-submit">Sign In</button>
+        </form>
+        <div class="login-help">
+            <p>New to CineBot? <a href="#">Sign up now.</a></p>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- My List -->
+<div id="listModal" class="modal-overlay">
+    <div class="modal-content list-modal-box">
+        <span class="close-list">&times;</span>
+        <h2>My List</h2>
+        <div id="listModalContainer">
+            <!-- Saved movies will be injected here via JS -->
+        </div>
+        <div class="list-footer">
+            <button id="clearAllBtn" class="btn-submit">Clear All</button>
+        </div>
+    </div>
+</div>
+
+
+
+  <script src="movie.js"></script>   
+</body>
+
+
+</html>
